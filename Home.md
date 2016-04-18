@@ -19,14 +19,12 @@ HTML - je hypertextový značkový jazyk určený na vytváranie webových strá
 # Textový editor
 Na začiatok si potrebujeme povedať v čom budeme písať a editovať súbory html a iné... Mne osobne sa najlepšie pracuje  s [Sublime Text ](https://www.sublimetext.com/) najčastejšie ho používam na také menšie menej náročne projekty. Do výberu textového editoru Vám ale nijak nebudem zasahovať je to vaša voľba takže pracujte s tým ktorý vám najviac vyhovuje.
 
-<code>
-<!DOCTYPE html>
-<html>
-<head>
-	<title></title>
-</head>
-<body>
+          <!DOCTYPE html>
+          <html>
+            <head>
+	      <title></title>
+            </head>
+          <body>
 
-</body>
-</html>
-</code>
+          </body>
+          </html>
