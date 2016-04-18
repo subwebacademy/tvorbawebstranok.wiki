@@ -15,3 +15,6 @@ Na začiatok trochu pokecu a hneď ideme makať
 
 HTML - je hypertextový značkový jazyk určený na vytváranie webových stránok a iných informácií zobraziteľných vo webovom prehliadači. HTML kladie dôraz skôr na prezentáciu informácií (odseky, fonty, váha písma, tabuľky atď.) ako na sémantiku (význam slov).
 
+Na začiatok si potrebujeme povedať v čom budeme písať a editovať súbory html a iné... Ja najčastejšie na také menšie 
+projekty používam textový editor [Sublime Text ](https://www.sublimetext.com/)
+
