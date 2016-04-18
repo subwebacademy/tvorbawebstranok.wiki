@@ -5,7 +5,7 @@
 * Nejaké to jQuery
 * A nakoniec sa pustíme do PHP, Laravel
 
-Subweb Academy je projekt ktorým chceme bežným ľuďom ukázať ako sa začať venovať tvorbe webstránok.
+[Subweb Academy](http://www.subweb.sk) je projekt ktorým chceme bežným ľuďom ukázať ako sa začať venovať tvorbe webstránok.
 Budeme postupovať pekne od základov, začneme s jazykom HTML,CSS. Postupne naše stránky oživíme 
 o javaScript a jQuery.
 
