@@ -24,7 +24,44 @@ Popis nainštalovania Package Controlu:
 
 `import urllib.request,os,hashlib; h = '2915d1851351e5ee549c20394736b442' + '8bc59f460fa1548d1514676163dafc88'; pf = 'Package Control.sublime-package'; ipp = sublime.installed_packages_path(); urllib.request.install_opener( urllib.request.build_opener( urllib.request.ProxyHandler()) ); by = urllib.request.urlopen( 'http://packagecontrol.io/' + pf.replace(' ', '%20')).read(); dh = hashlib.sha256(by).hexdigest(); print('Error validating download (got %s instead of %s), please try manual install' % (dh, h)) if dh != h else open(os.path.join( ipp, pf), 'wb' ).write(by)`
 
-2. Spustíme si sublime text kde v jeho hornom menu klikneme na View ďalej na Show Console, následne vám zobrazí konzolu do ktorej nakopírujeme ten žvast
+2. Spustíme si sublime text kde v jeho hornom menu klikneme na View ďalej na Show Console, následne vám zobrazí konzolu do ktorej nakopírujeme ten žvast. Po nainštalovaní ho jednoducho vypnite a znova zapnite. 
+
+3. Skontrolujeme či bol správne nainštalovaný a to tak že opäť v hornom menu klikneme na Tools a potom na Command Palette.
+Zobrazí sa vám male pole na písanie a ak keď doň napíšete Package Control mal by ich vám pozobrazovať. A ak sa vám to nepodarilo urobte to všetko od znova.
+
+4. Teraz si môšte pridať nové package. Znova si klikneme na Tools -> Command Pallette -> napíšeš ( install package ). Po chvíľke sa načítajú všetky môžme package ktoré sa dajú nainštalovať.
+
+Package Control.sublime-settings
+CTRL + SHIFT + P, "Package Control Settings - User"
+(CMD + SHIFT + P na Macu)
+
+Tento kus kódu tam nakopčím a nainštalujú sa nám všetky potrebne package ktoré si myslím že budeme potrebovať
+
+`{
+	"auto_upgrade_last_run": null,
+	"installed_packages":
+	[
+		"AutoFileName",
+		"Autoprefixer",
+		"ColorHighlighter",
+		"CSS Color Converter",
+		"DocBlockr",
+		"Emmet",
+		"Highlight",
+		"HTML5",
+		"Inc-Dec-Value",
+		"JavaScript and jQuery API Completions",
+		"LiveStyle",
+		"Package Control",
+		"PxToEm",
+		"SideBarEnhancements",
+		"W3CValidators"
+	],
+	"repositories":
+	[
+		"https://github.com/Kronuz/ColorHighlighter"
+	]
+}` 
 
 # Základná štruktúra html dokumentu:
 Tak na začiatku je si potrebné povedať že každá naša vytváraná webstránka by mala mať vyčlenení priečinok do ktorého si budeme ukladať jednotlivé html dokumenty. Postupne si v tomto priečinku budeme vytvárať aj súbory s označením css. Každá webstránka by mala obsahovať html súbor z názvom **index.html** Tento súboj je vždy spúšťaný, zobrazovaný ako prvý. Väčšinou súbor index.html slúži ako domovská stránka.
