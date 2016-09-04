@@ -20,9 +20,11 @@ Na začiatok si potrebujeme povedať v čom budeme písať a editovať súbory h
 
 Popis nainštalovania Package Controlu:
 
-Po úspešnom nainštalovaný si jednoducho skopírujte tento kus žvastu :)
+1. Po úspešnom nainštalovaný si jednoducho skopírujte tento kus žvastu :)
 
 `import urllib.request,os,hashlib; h = '2915d1851351e5ee549c20394736b442' + '8bc59f460fa1548d1514676163dafc88'; pf = 'Package Control.sublime-package'; ipp = sublime.installed_packages_path(); urllib.request.install_opener( urllib.request.build_opener( urllib.request.ProxyHandler()) ); by = urllib.request.urlopen( 'http://packagecontrol.io/' + pf.replace(' ', '%20')).read(); dh = hashlib.sha256(by).hexdigest(); print('Error validating download (got %s instead of %s), please try manual install' % (dh, h)) if dh != h else open(os.path.join( ipp, pf), 'wb' ).write(by)`
+
+2. Spustíme si sublime text kde v jeho hornom menu klikneme na View ďalej na Show Console, následne vám zobrazí konzolu do ktorej nakopírujeme ten žvast
 
 # Základná štruktúra html dokumentu:
 Tak na začiatku je si potrebné povedať že každá naša vytváraná webstránka by mala mať vyčlenení priečinok do ktorého si budeme ukladať jednotlivé html dokumenty. Postupne si v tomto priečinku budeme vytvárať aj súbory s označením css. Každá webstránka by mala obsahovať html súbor z názvom **index.html** Tento súboj je vždy spúšťaný, zobrazovaný ako prvý. Väčšinou súbor index.html slúži ako domovská stránka.
