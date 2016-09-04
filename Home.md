@@ -62,6 +62,33 @@ Tento kus kódu tam nakopčím a nainštalujú sa nám všetky potrebne package 
 		"https://github.com/Kronuz/ColorHighlighter"
 	]
 }` 
+Doplnkové nastavenia:
+
+Preferences.sublime-settings
+CTRL + SHIFT + P, "Settings - User"
+(CMD + SHIFT + P na Macu)
+
+`{
+	"bold_folder_labels": true,
+	"detect_slow_plugins": true,
+	"fade_fold_buttons": true,
+	"font_size": 14.0,
+	"highlight_line": true,
+	"highlight_modified_tabs": true,
+	"ignored_packages":
+	[
+		"Vintage"
+	],
+	"itg_small_tabs": true,
+	"line_numbers": true,
+	"margin": 2,
+	"results_in_dialog": true,
+	"sublimelinter_disable":
+	[
+		"css"
+	],
+	"word_wrap": true
+}`
 
 # Základná štruktúra html dokumentu:
 Tak na začiatku je si potrebné povedať že každá naša vytváraná webstránka by mala mať vyčlenení priečinok do ktorého si budeme ukladať jednotlivé html dokumenty. Postupne si v tomto priečinku budeme vytvárať aj súbory s označením css. Každá webstránka by mala obsahovať html súbor z názvom **index.html** Tento súboj je vždy spúšťaný, zobrazovaný ako prvý. Väčšinou súbor index.html slúži ako domovská stránka.
