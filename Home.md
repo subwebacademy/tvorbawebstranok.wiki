@@ -13,8 +13,7 @@ o javaScript a jQuery.
 
 Na začiatok trochu pokecu a hneď ideme makať
 
-HTML - je hypertextový značkový jazyk určený na vytváranie webových stránok a iných informácií zobraziteľných vo webovom prehliadači. HTML kladie dôraz skôr na prezentáciu informácií (odseky, fonty, váha písma, tabuľky atď.) ako na sémantiku (význam slov).
-
+HTML - je hypertextový značkový jazyk určený na vytváranie webových stránok a iných informácií zobraziteľných vo webovom prehliadači. HTML kladie dôraz skôr na prezentáciu informácií (odseky, fonty, váha písma, tabuľky atď.) ako na sémantiku (význam slov). Možno si poviete že html a css sú dva rozdielne celky no nie je tomu vôbec tak. Každý kto sa venuje tvorbe webstránok musí vedieť oba tieto jazyky. Programovanie sa delí na také dva celky a to na frond-end časť webovej stránky a back-end časť. Frond-end má na starosti samotný výzor webovej stranky / aplikacie. Určuje kde sa na stránke budu nachádzať jednotlivé informácie (rozloženie textu). Back-end je jazyk bežiaci na strane servera ktorý vykonáva určité príkazy ktoré mu dáme. Malí príklad back-endu nájdeme práve v pozadí odosielacieho formulára ktorý slúžy na posielanie správ medzi používatelmi. 
 
 # Textový editor
 Na začiatok si potrebujeme povedať v čom budeme písať a editovať súbory html a iné... Mne osobne sa najlepšie pracuje  s [Sublime Text ](https://www.sublimetext.com/) najčastejšie ho používam na také menšie menej náročne projekty. Do výberu textového editoru Vám ale nijak nebudem zasahovať je to vaša voľba takže pracujte s tým ktorý vám najviac vyhovuje.
@@ -32,3 +31,4 @@ Tak na začiatku je si potrebné povedať že každá naša vytváraná webstrá
 
           </body>
           </html>
+
