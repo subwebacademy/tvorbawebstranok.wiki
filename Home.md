@@ -21,7 +21,7 @@ Na začiatok si potrebujeme povedať v čom budeme písať a editovať súbory h
 
 
 # Základná štruktúra html dokumentu:
-Tak na začiatku je si potrebné povedať že každá naša vytváraná webstránka by mala mať vyčlenení priečinok do ktorého si budeme ukladať jednotlivé html dokumenty. Postupne si v tomto priečinku budeme vytvárať aj súbory s označením css. Každá webstránka by mala obsahovať html súbor z názvom **index.html**
+Tak na začiatku je si potrebné povedať že každá naša vytváraná webstránka by mala mať vyčlenení priečinok do ktorého si budeme ukladať jednotlivé html dokumenty. Postupne si v tomto priečinku budeme vytvárať aj súbory s označením css. Každá webstránka by mala obsahovať html súbor z názvom **index.html** Tento súboj je vždy spúšťaný, zobrazovaný ako prvý. Väčšinou súbor index.html slúži ako domovská stránka.
 
           <!DOCTYPE html>
           <html>
